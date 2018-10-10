@@ -1099,7 +1099,7 @@ type: GET<br>
     "code": 200,<br>
     "msg": "请求成功",<br>
     "data": {<br>
-        "areaList": [<br>//Your Interest Area on CHEXPO ASEAN (Multiple) 多选框
+        "areaList": [//Your Interest Area on CHEXPO ASEAN (Multiple) 多选框<br>
             {<br>
                 "id": "00bb5f6b17024584bef5c3a301415c7d",<br>
                 "name": "Traditional herbal products",<br>
@@ -1221,7 +1221,7 @@ type: GET<br>
                 "delFlag": "0"<br>
             }<br>
         ],<br>
-        "businessTypeList": [<br>//Business Type下拉框
+        "businessTypeList": [//Business Type下拉框<br>
             {<br>
                 "degFlag": "0",<br>
                 "context": "Importer/Wholesalers/Retailers/ E-commerce platform",<br>
@@ -1271,7 +1271,7 @@ type: GET<br>
                 "type": "businessType"<br>
             }<br>
         ],<br>
-        "conferenceList": [<br>//Your Interested Conference or Events (Multiple) 多选框
+        "conferenceList": [//Your Interested Conference or Events (Multiple) 多选框<br>
             {<br>
                 "id": "d3331fff5d4f4938a5817d6b76c1923b",<br>
                 "name": "Thematic lecture: Traditional Chinese Massage Therapy,10:30-12:00,Nov.28,",<br>
@@ -1329,7 +1329,7 @@ type: GET<br>
                 "delFlag": "0"<br>
             }<br>
         ],<br>
-        "countryList": [<br>//Country下拉框
+        "countryList": [//Country下拉框<br>
             {<br>
                 "degFlag": "0",<br>
                 "context": "China",<br>
@@ -1403,7 +1403,7 @@ type: GET<br>
                 "type": "country"<br>
             }<br>
         ],<br>
-        "whereList": [<br>//Where did you find out about CHEXPO? (Multiple) 多选框
+        "whereList": [//Where did you find out about CHEXPO? (Multiple) 多选框<br>
             {<br>
                 "id": "aefeb2ac8493409f9c77fffa011e35cd",<br>
                 "name": "Newspapers Advertisement",<br>
