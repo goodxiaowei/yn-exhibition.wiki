@@ -1092,144 +1092,408 @@ comment: "C" 中文 "E" 英文
 # 10 visiterOption Vistor visitor Registration注册页面选项
 url: http://47.94.174.103:8800/visiterOption<br>
 type: GET<br>
-param: category<br>
-required: true<br>
-comment: 参数:<br>
- 0 Your Interest Area on CHEXPO ASEAN (Multiple)<br>
- 1 Your Interested Conference or Events (Multiple)<br>
- 2 Where did you find out about CHEXPO? (Multiple)<br>
-## request: 0<br>
+## request: <br>
 ## response:
 ### 成功
 {<br>
     "code": 200,<br>
     "msg": "请求成功",<br>
-    "data": [<br>
-        {<br>
-            "id": "00bb5f6b17024584bef5c3a301415c7d",<br>
-            "name": "Traditional herbal products",<br>
-            "category": "0",<br>
-            "sort": 1,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "9633027ac1fc4ad19a8663946669a8c1",<br>
-            "name": "Traditional patent medicines",<br>
-            "category": "0",<br>
-            "sort": 2,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "27b74237d2cb42de8072f1dd043b1e1e",<br>
-            "name": "Functional products",<br>
-            "category": "0",<br>
-            "sort": 3,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "9a206ccd134949ebb780385f6122dd72",<br>
-            "name": "Organic food",<br>
-            "category": "0",<br>
-            "sort": 4,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "5d5f5f29cbbf4d55a91437befd0c72c6",<br>
-            "name": "Medical consumables",<br>
-            "category": "0",<br>
-            "sort": 5,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "834cf7cbfdc847a38d214983e2abb043",<br>
-            "name": "Diagnostic devices",<br>
-            "category": "0",<br>
-            "sort": 6,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "e2875a98b9494339ab1f70b6c19e7270",<br>
-            "name": "Laboratory equipment and materials",<br>
-            "category": "0",<br>
-            "sort": 7,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "8824da40b0c94cf8bdbdbcbef1782ccc",<br>
-            "name": "Household rehabilitation and care",<br>
-            "category": "0",<br>
-            "sort": 8,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "afb156d529404dee83fbdfec421f8a00",<br>
-            "name": "Women and Children Products",<br>
-            "category": "0",<br>
-            "sort": 9,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "25899a6e7c8746fdb80f4b4f9cb999aa",<br>
-            "name": "Life care and elderly care",<br>
-            "category": "0",<br>
-            "sort": 10,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "cc0070e8d49447f4b51c90341111c4f0",<br>
-            "name": "Health management and consultation",<br>
-            "category": "0",<br>
-            "sort": 11,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "2577e4fb77f144a8a40bca46acc93abe",<br>
-            "name": "Acupuncture and massage",<br>
-            "category": "0",<br>
-            "sort": 12,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "73dca4946f8544648e46311b140ffb73",<br>
-            "name": "E-commerce, Internet+",<br>
-            "category": "0",<br>
-            "sort": 13,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "8d1370f9d23f4bbf8dc01da3ea56eff7",<br>
-            "name": "Third-party certification",<br>
-            "category": "0",<br>
-            "sort": 14,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "65bbd34ba3e34e5fade950ecc7ce5b9f",<br>
-            "name": "Others",<br>
-            "category": "0",<br>
-            "sort": 30,<br>
-            "lan": "1",<br>
-            "delFlag": "0"<br>
-        }<br>
-    ],<br>
-    "pageNum": 1,<br>
-    "pageSize": 15,<br>
-    "pageCount": 1,<br>
-    "totalCount": 15<br>
+    "data": {<br>
+        "areaList": [<br>//Your Interest Area on CHEXPO ASEAN (Multiple) 多选框
+            {<br>
+                "id": "00bb5f6b17024584bef5c3a301415c7d",<br>
+                "name": "Traditional herbal products",<br>
+                "category": "0",<br>
+                "sort": 1,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "9633027ac1fc4ad19a8663946669a8c1",<br>
+                "name": "Traditional patent medicines",<br>
+                "category": "0",<br>
+                "sort": 2,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "27b74237d2cb42de8072f1dd043b1e1e",<br>
+                "name": "Functional products",<br>
+                "category": "0",<br>
+                "sort": 3,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "9a206ccd134949ebb780385f6122dd72",<br>
+                "name": "Organic food",<br>
+                "category": "0",<br>
+                "sort": 4,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "5d5f5f29cbbf4d55a91437befd0c72c6",<br>
+                "name": "Medical consumables",<br>
+                "category": "0",<br>
+                "sort": 5,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "834cf7cbfdc847a38d214983e2abb043",<br>
+                "name": "Diagnostic devices",<br>
+                "category": "0",<br>
+                "sort": 6,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "e2875a98b9494339ab1f70b6c19e7270",<br>
+                "name": "Laboratory equipment and materials",<br>
+                "category": "0",<br>
+                "sort": 7,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "8824da40b0c94cf8bdbdbcbef1782ccc",<br>
+                "name": "Household rehabilitation and care",<br>
+                "category": "0",<br>
+                "sort": 8,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "afb156d529404dee83fbdfec421f8a00",<br>
+                "name": "Women and Children Products",<br>
+                "category": "0",<br>
+                "sort": 9,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "25899a6e7c8746fdb80f4b4f9cb999aa",<br>
+                "name": "Life care and elderly care",<br>
+                "category": "0",<br>
+                "sort": 10,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "cc0070e8d49447f4b51c90341111c4f0",<br>
+                "name": "Health management and consultation",<br>
+                "category": "0",<br>
+                "sort": 11,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "2577e4fb77f144a8a40bca46acc93abe",<br>
+                "name": "Acupuncture and massage",<br>
+                "category": "0",<br>
+                "sort": 12,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "73dca4946f8544648e46311b140ffb73",<br>
+                "name": "E-commerce, Internet+",<br>
+                "category": "0",<br>
+                "sort": 13,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "8d1370f9d23f4bbf8dc01da3ea56eff7",<br>
+                "name": "Third-party certification",<br>
+                "category": "0",<br>
+                "sort": 14,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "65bbd34ba3e34e5fade950ecc7ce5b9f",<br>
+                "name": "Others",<br>
+                "category": "0",<br>
+                "sort": 30,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            }<br>
+        ],<br>
+        "businessTypeList": [<br>//Business Type下拉框
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Importer/Wholesalers/Retailers/ E-commerce platform",<br>
+                "id": 13,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Supermarkets and convenience stores",<br>
+                "id": 14,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Drug Stores/Herbal Stores/Pharmacies/clinics",<br>
+                "id": 15,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Direct sales channels",<br>
+                "id": 16,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Public and private hospitals",<br>
+                "id": 17,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Medical products dealers: Consumables, Lab Instrument, Medical Devices, Laboratory",<br>
+                "id": 18,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Equipment, Analytical testing,etc",<br>
+                "id": 19,<br>
+                "type": "businessType"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Healthcare providers: home care, beauty care, spa, medical tourism, personal care  Elderly care system operators",<br>
+                "id": 20,<br>
+                "type": "businessType"<br>
+            }<br>
+        ],<br>
+        "conferenceList": [<br>//Your Interested Conference or Events (Multiple) 多选框
+            {<br>
+                "id": "d3331fff5d4f4938a5817d6b76c1923b",<br>
+                "name": "Thematic lecture: Traditional Chinese Massage Therapy,10:30-12:00,Nov.28,",<br>
+                "category": "1",<br>
+                "sort": 1,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "a2a6ad3dc8a4497ab0a606125d0f37bf",<br>
+                "name": "B2B meetings with Apotek Roxy,14:30-17:30, Nov.28",<br>
+                "category": "1",<br>
+                "sort": 2,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "ac65269edccd4ff38184ca93f6a0b0d2",<br>
+                "name": "Belt and Road Forum on Healthcare Cooperation-Session 1:Herbal Medicines and Health Products, 10:00-12:00, Nov.29",<br>
+                "category": "1",<br>
+                "sort": 3,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "def28e36a2d4414aab9b6bf7c41cb53c",<br>
+                "name": "Belt and Road Forum on Healthcare Cooperation-Session 2: Medical Industry Cooperation,14:30-16:30, Nov.29",<br>
+                "category": "1",<br>
+                "sort": 4,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "8ae7e011bf7143458ade2793282179dd",<br>
+                "name": "B2B meetings on medical devices,10:00-12:00,Nov.29",<br>
+                "category": "1",<br>
+                "sort": 5,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "6bcdb45f30804fc5966b8939a1f619b9",<br>
+                "name": "B2B meetings on traditional medicines,14:00-17:00,Nov.29",<br>
+                "category": "1",<br>
+                "sort": 6,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "0d28821859c64cf7b44125c38c63294d",<br>
+                "name": "B2B meetings on Indonesian Specialty Products,10:00-12:00,Nov.30",<br>
+                "category": "1",<br>
+                "sort": 7,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            }<br>
+        ],<br>
+        "countryList": [<br>//Country下拉框
+            {<br>
+                "degFlag": "0",<br>
+                "context": "China",<br>
+                "id": 1,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Brunei Darussalam",<br>
+                "id": 2,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Cambodia",<br>
+                "id": 3,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Indonesia",<br>
+                "id": 4,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Lao PDR",<br>
+                "id": 5,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Malaysia",<br>
+                "id": 6,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Myanmar",<br>
+                "id": 7,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Philippines",<br>
+                "id": 8,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Singapore",<br>
+                "id": 9,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Thailand",<br>
+                "id": 10,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Viet Nam",<br>
+                "id": 11,<br>
+                "type": "country"<br>
+            },<br>
+            {<br>
+                "degFlag": "0",<br>
+                "context": "Others",<br>
+                "id": 12,<br>
+                "type": "country"<br>
+            }<br>
+        ],<br>
+        "whereList": [<br>//Where did you find out about CHEXPO? (Multiple) 多选框
+            {<br>
+                "id": "aefeb2ac8493409f9c77fffa011e35cd",<br>
+                "name": "Newspapers Advertisement",<br>
+                "category": "2",<br>
+                "sort": 1,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "75b9e59e07d94590a4ebda9d88a06d96",<br>
+                "name": "Magazine Advertisement",<br>
+                "category": "2",<br>
+                "sort": 2,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "d653c7cf3c4d49f5b0d9b81956fa1df6",<br>
+                "name": "Portal/Official Website",<br>
+                "category": "2",<br>
+                "sort": 3,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "a772c27e4b714fb19af7bde3e9a6e357",<br>
+                "name": "Radio",<br>
+                "category": "2",<br>
+                "sort": 4,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "68c0679b415e41e6af14f36daf53743a",<br>
+                "name": "Google or other social media",<br>
+                "category": "2",<br>
+                "sort": 5,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {
+                "id": "127987bf69f149bea708e80c855c6bfd",<br>
+                "name": "Government/Professional Associations",<br>
+                "category": "2",<br>
+                "sort": 6,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "3a68335d87f64538bbba63c75425e409",<br>
+                "name": "Foreign Consulate",<br>
+                "category": "2",<br>
+                "sort": 7,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "1363051fec254259b1bf0ce1e211c2bc",<br>
+                "name": "Direct Mail",<br>
+                "category": "2",<br>
+                "sort": 8,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "6c4e6fcd41324542859194aa1fd5f93d",<br>
+                "name": "Supplier/Trader",<br>
+                "category": "2",<br>
+                "sort": 9,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "59ede756d8a041e4b7c478ade93f607f",<br>
+                "name": "Direct E-mail",<br>
+                "category": "2",<br>
+                "sort": 9,<br>
+                "lan": "1",<br>
+                "delFlag": "0"<br>
+            },<br>
+            {<br>
+                "id": "ebe34630c9324473bf85f41410fd7129",<br>
+                "name": "Invited by an Exhibiting Company",<br>
+                "category": "2",<br>
+                "sort": 10,<br>
+                "lan": "1",<br>
+                "delFlag": "0"
+            }<br>
+        ]<br>
+    }<br>
 }<br>
 ### 失败
 {<br>
