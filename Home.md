@@ -1106,10 +1106,10 @@ comment: "C" 中文 "E" 英文
             {<br>
                 "id": "00bb5f6b17024584bef5c3a301415c7d",<br>
                 "name": "Traditional herbal products",<br>
-                "category": "0",<br>
-                "sort": 1,<br>
-                "lan": "1",<br>
-                "delFlag": "0"<br>
+                "category": "0",//分类<br>
+                "sort": 1,//排序 正序排列<br>
+                "lan": "1",//语言 0 中文 1 英文<br>
+                "delFlag": "0" //数据状态 0 有效 1 无效<br>
             },<br>
             {<br>
                 "id": "9633027ac1fc4ad19a8663946669a8c1",<br>
