@@ -1226,51 +1226,67 @@ comment: "C" 中文 "E" 英文
         ],<br>
         "businessTypeList": [//Business Type下拉框<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Importer/Wholesalers/Retailers/ E-commerce platform",<br>
                 "id": 13,<br>
+                "sort": 1,<br>
+                "lan": "1",<br>
+                "context": "Importer/Wholesalers/Retailers/ E-commerce platform",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Supermarkets and convenience stores",<br>
                 "id": 14,<br>
+                "sort": 2,<br>
+                "lan": "1",<br>
+                "context": "Supermarkets and convenience stores",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Drug Stores/Herbal Stores/Pharmacies/clinics",<br>
                 "id": 15,<br>
+                "sort": 3,<br>
+                "lan": "1",<br>
+                "context": "Drug Stores/Herbal Stores/Pharmacies/clinics",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Direct sales channels",<br>
                 "id": 16,<br>
+                "sort": 4,<br>
+                "lan": "1",<br>
+                "context": "Direct sales channels",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Public and private hospitals",<br>
                 "id": 17,<br>
+                "sort": 5,<br>
+                "lan": "1",<br>
+                "context": "Public and private hospitals",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Medical products dealers: Consumables, Lab Instrument, Medical Devices, Laboratory",<br>
                 "id": 18,<br>
+                "sort": 6,<br>
+                "lan": "1",<br>
+                "context": "Medical products dealers: Consumables, Lab Instrument, Medical Devices, Laboratory",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Equipment, Analytical testing,etc",<br>
                 "id": 19,<br>
+                "sort": 7,<br>
+                "lan": "1",<br>
+                "context": "Equipment, Analytical testing,etc",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Healthcare providers: home care, beauty care, spa, medical tourism, personal care  Elderly care system operators",<br>
                 "id": 20,<br>
+                "sort": 8,<br>
+                "lan": "1",<br>
+                "context": "Healthcare providers: home care, beauty care, spa, medical tourism, personal care  Elderly care system operators",<br>
+                "degFlag": "0",<br>
                 "type": "businessType"<br>
             }<br>
         ],<br>
@@ -1334,75 +1350,99 @@ comment: "C" 中文 "E" 英文
         ],<br>
         "countryList": [//Country下拉框<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "China",<br>
                 "id": 1,<br>
+                "sort": 1,<br>
+                "lan": "1",<br>
+                "context": "China",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Brunei Darussalam",<br>
                 "id": 2,<br>
+                "sort": 2,<br>
+                "lan": "1",<br>
+                "context": "Brunei Darussalam",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Cambodia",<br>
                 "id": 3,<br>
+                "sort": 3,<br>
+                "lan": "1",<br>
+                "context": "Cambodia",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Indonesia",<br>
                 "id": 4,<br>
+                "sort": 4,<br>
+                "lan": "1",<br>
+                "context": "Indonesia",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Lao PDR",<br>
                 "id": 5,<br>
+                "sort": 5,<br>
+                "lan": "1",<br>
+                "context": "Lao PDR",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Malaysia",<br>
                 "id": 6,<br>
+                "sort": 6,<br>
+                "lan": "1",<br>
+                "context": "Malaysia",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Myanmar",<br>
                 "id": 7,<br>
+                "sort": 7,<br>
+                "lan": "1",<br>
+                "context": "Myanmar",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Philippines",<br>
                 "id": 8,<br>
+                "sort": 8,<br>
+                "lan": "1",<br>
+                "context": "Philippines",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Singapore",<br>
                 "id": 9,<br>
+                "sort": 9,<br>
+                "lan": "1",<br>
+                "context": "Singapore",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Thailand",<br>
                 "id": 10,<br>
+                "sort": 10,<br>
+                "lan": "1",<br>
+                "context": "Thailand",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Viet Nam",<br>
                 "id": 11,<br>
+                "sort": 11,<br>
+                "lan": "1",<br>
+                "context": "Viet Nam",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             },<br>
             {<br>
-                "degFlag": "0",<br>
-                "context": "Others",<br>
                 "id": 12,<br>
+                "sort": 12,<br>
+                "lan": "1",<br>
+                "context": "Others",<br>
+                "degFlag": "0",<br>
                 "type": "country"<br>
             }<br>
         ],<br>
