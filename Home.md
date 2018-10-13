@@ -1092,6 +1092,9 @@ comment: "C" 中文 "E" 英文
 # 10 visiterOption Vistor visitor Registration注册页面选项
 url: http://47.94.174.103:8800/visiterOption<br>
 type: GET<br>
+param: language<br>
+required: true<br>
+comment: "C" 中文 "E" 英文
 ## request: <br>
 ## response:
 ### 成功
