@@ -562,208 +562,207 @@ required: true<br>
 default: "C"<br>
 comment: 切换中英文 "C" 中文 "E" 英文<br><br>
 
-param: category<br>
-type: Integer<br>
-required: true<br>
-comment: <br>
 1 Traditional Health Care Products<br>
-2 Medical Products<br>
 3 Home Care<br>
 4 Health and Medical Services<br>
 
 ## response:
 ### 成功
 {<br>
-    "code": 200,<br>
-    "msg": "请求成功",<br>
-    "data": [<br>
-        {<br>
-            "id": "802f700e583044b089a40d585a8d7860",<br>
-            "categoryId": "传统医药保健品",<br>
-            "title": "传统草药",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-1.png",<br>
-            "lan": "0",<br>
-            "sort": 11,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:21:46.0",<br>
-            "updateDate": "2018-05-17 15:20:25.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "8ae8db329ead43e88c3fbe2a3d2dd8c0",<br>
-            "categoryId": "传统医药保健品",<br>
-            "title": "传统保健品",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-2.png",<br>
-            "lan": "0",<br>
-            "sort": 12,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:22:11.0",<br>
-            "updateDate": "2018-05-17 15:20:29.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "e4943b19da6a47fbbdec212df4cf92a5",<br>
-            "categoryId": "传统医药保健品",<br>
-            "title": "功能产品",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-3.png",<br>
-            "lan": "0",<br>
-            "sort": 13,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:22:34.0",<br>
-            "updateDate": "2018-05-17 15:20:34.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "2773fa416c184ff09160e1c4c139fb11",<br>
-            "categoryId": "传统医药保健品",<br>
-            "title": "有机食品",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-4.png",<br>
-            "lan": "0",<br>
-            "sort": 14,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:22:57.0",<br>
-            "updateDate": "2018-05-17 15:20:38.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "4142d5f78cba4a0d861c3d1565de77dc",<br>
-            "categoryId": "医疗产品",<br>
-            "title": "医用耗材",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-1.png",<br>
-            "lan": "0",<br>
-            "sort": 21,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:25:33.0",<br>
-            "updateDate": "2018-05-17 15:20:43.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "c62344f0aacc4d79a35f88ee7b84bf54",<br>
-            "categoryId": "医疗产品",<br>
-            "title": "诊疗设备",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-2.png",<br>
-            "lan": "0",<br>
-            "sort": 22,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:25:46.0",<br>
-            "updateDate": "2018-05-17 15:20:47.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "cfaf60d1a2d6445395a04befb3992285",<br>
-            "categoryId": "医疗产品",<br>
-            "title": "实验室仪器及耗材",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-3.png",<br>
-            "lan": "0",<br>
-            "sort": 23,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:26:03.0",<br>
-            "updateDate": "2018-05-17 15:20:52.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "bcd1a1ea22194fb5b897752e6abce035",<br>
-            "categoryId": "家庭护理与关爱",<br>
-            "title": "家用康复与护理",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-1.png",<br>
-            "lan": "0",<br>
-            "sort": 31,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:26:29.0",<br>
-            "updateDate": "2018-05-17 15:20:56.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "e23448f6711b405cb73d89312c123bc1",<br>
-            "categoryId": "家庭护理与关爱",<br>
-            "title": "妇幼产品",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-2.png",<br>
-            "lan": "0",<br>
-            "sort": 32,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:26:42.0",<br>
-            "updateDate": "2018-05-17 15:20:59.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "0d65b5f15fe14ea0946892a12e1702d2",<br>
-            "categoryId": "家庭护理与关爱",<br>
-            "title": "养生养老",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-3.png",<br>
-            "lan": "0",<br>
-            "sort": 33,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:26:57.0",<br>
-            "updateDate": "2018-05-17 15:21:03.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "458198f3ca1041e0bf94fe0549ae4677",<br>
-            "categoryId": "医疗健康服务",<br>
-            "title": "健康管理与咨询",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-1.png",<br>
-            "lan": "0",<br>
-            "sort": 41,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:26:14.0",<br>
-            "updateDate": "2018-05-17 15:21:07.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "04f44de4775947fcae439f8da110be4c",<br>
-            "categoryId": "医疗健康服务",<br>
-            "title": "针灸推拿",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/02/545.png",<br>
-            "lan": "0",<br>
-            "sort": 42,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-29 11:27:08.0",
-            "updateDate": "2018-05-17 15:21:14.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "411347e71a2848b58c8e40390fcb1ef6",<br>
-            "categoryId": "医疗健康服务",<br>
-            "title": "电子商务，互联网+",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-3.png",<br>
-            "lan": "0",<br>
-            "sort": 43,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-30 17:52:03.0",<br>
-            "updateDate": "2018-05-17 15:21:19.0",<br>
-            "delFlag": "0"<br>
-        },<br>
-        {<br>
-            "id": "95038cbb379943da841760510bcd6210",<br>
-            "categoryId": "医疗健康服务",<br>
-            "title": "第三方认证服务",<br>
-            "content": "",<br>
-            "image": "http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-4.png",<br>
-            "lan": "0",<br>
-            "sort": 44,<br>
-            "useType": 1,<br>
-            "createDate": "2018-01-30 17:52:29.0",<br>
-            "updateDate": "2018-05-17 15:21:23.0",<br>
-            "delFlag": "0"<br>
-        }<br>
-    ],<br>
-    "pageNum": 1,<br>
-    "pageSize": 14,<br>
-    "pageCount": 1,<br>
-    "totalCount": 14<br>
+    "code":200,<br>
+    "msg":"请求成功",<br>
+    "data":{<br>
+        "medicallHomeShowList": //Medical Products[<br>
+            {<br>
+                "id":"4142d5f78cba4a0d861c3d1565de77dc",<br>
+                "categoryId":"医疗产品",<br>
+                "title":"医用耗材",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-1.png",<br>
+                "lan":"0",<br><br>
+                "sort":21,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:25:33.0",<br>
+                "updateDate":"2018-05-17 15:20:43.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"c62344f0aacc4d79a35f88ee7b84bf54",<br>
+                "categoryId":"医疗产品",<br>
+                "title":"诊疗设备",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-2.png",<br>
+                "lan":"0",<br>
+                "sort":22,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:25:46.0",<br>
+                "updateDate":"2018-05-17 15:20:47.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"cfaf60d1a2d6445395a04befb3992285",<br>
+                "categoryId":"医疗产品",<br>
+                "title":"实验室仪器及耗材",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/2-3.png",<br>
+                "lan":"0",<br>
+                "sort":23,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:26:03.0",<br>
+                "updateDate":"2018-05-17 15:20:52.0",<br>
+                "delFlag":"0"<br>
+            }<br>
+        ],<br>
+        "healthHomeShowList"://Health and Medical Services[<br>
+            {<br>
+                "id":"458198f3ca1041e0bf94fe0549ae4677",<br>
+                "categoryId":"医疗健康服务",<br>
+                "title":"健康管理与咨询",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-1.png",<br>
+                "lan":"0",<br>
+                "sort":41,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:26:14.0",<br>
+                "updateDate":"2018-05-17 15:21:07.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"04f44de4775947fcae439f8da110be4c",<br>
+                "categoryId":"医疗健康服务",<br>
+                "title":"针灸推拿",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/02/545.png",<br>
+                "lan":"0",<br>
+                "sort":42,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:27:08.0",<br>
+                "updateDate":"2018-05-17 15:21:14.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"411347e71a2848b58c8e40390fcb1ef6",<br>
+                "categoryId":"医疗健康服务",<br>
+                "title":"电子商务，互联网+",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-3.png",<br>
+                "lan":"0",<br>
+                "sort":43,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-30 17:52:03.0",<br>
+                "updateDate":"2018-05-17 15:21:19.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"95038cbb379943da841760510bcd6210",<br>
+                "categoryId":"医疗健康服务",<br>
+                "title":"第三方认证服务",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/4-4.png",<br>
+                "lan":"0",<br>
+                "sort":44,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-30 17:52:29.0",<br>
+                "updateDate":"2018-05-17 15:21:23.0",<br>
+                "delFlag":"0"<br>
+            }<br>
+        ],<br>
+        "homeCareHomeShowList":[//Home Care<br>
+            {<br>
+                "id":"bcd1a1ea22194fb5b897752e6abce035",<br>
+                "categoryId":"家庭护理与关爱",<br>
+                "title":"家用康复与护理",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-1.png",<br>
+                "lan":"0",<br>
+                "sort":31,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:26:29.0",<br>
+                "updateDate":"2018-05-17 15:20:56.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"e23448f6711b405cb73d89312c123bc1",<br>
+                "categoryId":"家庭护理与关爱",<br>
+                "title":"妇幼产品",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-2.png",<br>
+                "lan":"0",<br>
+                "sort":32,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:26:42.0",<br>
+                "updateDate":"2018-05-17 15:20:59.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"0d65b5f15fe14ea0946892a12e1702d2",<br>
+                "categoryId":"家庭护理与关爱",<br>
+                "title":"养生养老",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/3-3.png",<br>
+                "lan":"0",<br>
+                "sort":33,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:26:57.0",<br>
+                "updateDate":"2018-05-17 15:21:03.0",<br>
+                "delFlag":"0"<br>
+            }<br>
+        ],<br>
+        "traditionalHomeShowList":[//Traditional Health Care Products<br>
+            {<br>
+                "id":"802f700e583044b089a40d585a8d7860",<br>
+                "categoryId":"传统医药保健品",<br>
+                "title":"传统草药",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-1.png",<br>
+                "lan":"0",<br>
+                "sort":11,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:21:46.0",<br>
+                "updateDate":"2018-05-17 15:20:25.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"8ae8db329ead43e88c3fbe2a3d2dd8c0",<br>
+                "categoryId":"传统医药保健品",<br>
+                "title":"传统保健品",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-2.png",<br>
+                "lan":"0",<br>
+                "sort":12,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:22:11.0",<br>
+                "updateDate":"2018-05-17 15:20:29.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"e4943b19da6a47fbbdec212df4cf92a5",<br>
+                "categoryId":"传统医药保健品",<br>
+                "title":"功能产品",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-3.png",<br>
+                "lan":"0",<br>
+                "sort":13,<br>
+                "useType":1,<br><br>
+                "createDate":"2018-01-29 11:22:34.0",<br>
+                "updateDate":"2018-05-17 15:20:34.0",<br>
+                "delFlag":"0"<br>
+            },<br>
+            {<br>
+                "id":"2773fa416c184ff09160e1c4c139fb11",<br>
+                "categoryId":"传统医药保健品",<br>
+                "title":"有机食品",<br>
+                "content":"",<br>
+                "image":"http://47.94.174.103:8088/userfiles/1/images/home/image/2018/01/1-4.png",<br>
+                "lan":"0",<br>
+                "sort":14,<br>
+                "useType":1,<br>
+                "createDate":"2018-01-29 11:22:57.0",<br>
+                "updateDate":"2018-05-17 15:20:38.0",<br>
+                "delFlag":"0"<br>
+            }<br>
+        ]<br>
+    }<br>
 }<br>
 ### 失败
 {<br>
@@ -784,16 +783,21 @@ comment: 切换中英文 "C" 中文 "E" 英文<br>
 ## response:
 ### 成功
 {<br>
-    "code": 200,<br>
-    "msg": "请求成功",<br>
-    "data": {<br>
-        "id": "cn1",<br>
-        "logo": "http://47.94.174.103:8088/userfiles/1/images/home/logo/2018/02/zhanhuilogo.png",<br>
-        "times": "2018年3月8号",<br>
-        "wheres": "印度尼西亚,雅加达",<br>
-        "lan": "0",<br>
-        "remarks": "",<br>
-        "bookAStand": "http://www.lezhan.com.cn/Web/ExhibitionInfo/CompanyEnroll.aspx?ExhibitionID=758&amp;ApplyType=2&amp;GetType="<br>
+    "code":200,<br>
+    "msg":"请求成功",<br>
+    "data":{<br>
+        "id":"cnhome1",<br>
+        "imageName":"首页焦点图",<br>
+        "imageDesc":"中国医疗健康（印尼）品牌展",<br>
+        "iamgeContent":"<p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">印尼作为海上丝绸之路的重要节点国家，在东盟亦占据举足轻重的地位，其庞大的人口和消费市场有着强大的吸引力。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">为进一步落实“一带一路”倡议，为企业搭建开拓东南亚医疗健康市场的平台，国家商务部将于2018年11月28-30日在印尼雅加达举办首届中国医疗健康（印尼）品牌展，该展将由中国医药保健品进出口商会和商务部外贸事务发展局共同承办。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">这将是国家商务部在海外主办的首个该细分领域的主题品牌展，将为中国医疗健康产业树立形象、促进优质产品和企业走出去提供最优质的平台和机遇。</span> </p>",<br>
+        "imageNum":1,<br>
+        "useType":1,<br>
+        "createId":"",<br>
+        "createDate":"2018-01-29 11:16:29.0",<br>
+        "imageUrl":"http://47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
+        "imagePath":"//47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
+        "imageHref":"",<br>
+        "positionType":1<br>
     }<br>
 }<br>
 ### 失败
