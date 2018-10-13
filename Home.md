@@ -1619,3 +1619,30 @@ required: true<br>
   "msg": "请求失败",<br>
   "data": "异常信息"<br>
 }<br>
+
+# 12 展会特色READ ME
+url: http://47.94.174.103:8800/cmsArticleData<br>
+type: GET<br>
+param: id<br>
+required: true<br>
+comment: 取展会特色list中的id<br>
+
+## response: <br>
+### 成功
+{<br>
+    "code":200,<br>
+    "msg":"请求成功",<br>
+    "data":{<br>
+        "id":"302bd9db5a2440b888b99948fd3dc074",<br>
+        "content":"<p style="text-indent:43px"><span style="font-family: 仿宋; font-size: 18px;">近年来，为鼓励我国企业赴境外开展投资与贸易，国家相继出台了一系列的扶持政策。</span><span style="font-family: 仿宋; font-size: 18px;">“</span><span style="font-family: 仿宋; font-size: 18px;">一带一路”战略的扎实推进，更是为企业“走出去”创造了良好的条件。印尼作为海上丝绸之路的重要节点国家，在东盟亦占据举足轻重的地位，其庞大的人口和消费市场对我企业有着极大的吸引力。</span></p><p style="text-indent:43px"><span style="font-family: 仿宋; font-size: 18px;">为进一步落实“一带一路”倡议，为企业搭建开拓东南亚医疗健康市场的平台，商务部拟于2018年11月28-30日在印尼雅加达举办首届中国医疗健康（印尼）品牌展，展出内容包括传统医药健康及医用敷料耗材两大主题。该项目将是国家商务部在海外主办的首个该细分领域主题的品牌展，对树立中国医疗健康产业形象，鼓励优秀企业走出去有着重要的意义。目前，将该展列入非商展项目的工作正在进行中。</span></p><p><br/></p>",<br>
+        "copyfrom":"",<br>
+        "relation":"",<br>
+        "allowComment":"1"<br>
+    }<br>
+}<br>
+### 失败
+{<br>
+  "code": 500,<br>
+  "msg": "请求失败",<br>
+  "data": "异常信息"<br>
+}<br>
