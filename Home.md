@@ -789,7 +789,7 @@ comment: 切换中英文 "C" 中文 "E" 英文<br>
         "id":"cnhome1",<br>
         "imageName":"首页焦点图",<br>
         "imageDesc":"中国医疗健康（印尼）品牌展",<br>
-        "iamgeContent":"<p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">印尼作为海上丝绸之路的重要节点国家，在东盟亦占据举足轻重的地位，其庞大的人口和消费市场有着强大的吸引力。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">为进一步落实“一带一路”倡议，为企业搭建开拓东南亚医疗健康市场的平台，国家商务部将于2018年11月28-30日在印尼雅加达举办首届中国医疗健康（印尼）品牌展，该展将由中国医药保健品进出口商会和商务部外贸事务发展局共同承办。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">这将是国家商务部在海外主办的首个该细分领域的主题品牌展，将为中国医疗健康产业树立形象、促进优质产品和企业走出去提供最优质的平台和机遇。</span> </p>",<br>
+        "imageContent":"<p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">印尼作为海上丝绸之路的重要节点国家，在东盟亦占据举足轻重的地位，其庞大的人口和消费市场有着强大的吸引力。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">为进一步落实“一带一路”倡议，为企业搭建开拓东南亚医疗健康市场的平台，国家商务部将于2018年11月28-30日在印尼雅加达举办首届中国医疗健康（印尼）品牌展，该展将由中国医药保健品进出口商会和商务部外贸事务发展局共同承办。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">这将是国家商务部在海外主办的首个该细分领域的主题品牌展，将为中国医疗健康产业树立形象、促进优质产品和企业走出去提供最优质的平台和机遇。</span> </p>",<br>
         "imageNum":1,<br>
         "useType":1,<br>
         "createId":"",<br>
