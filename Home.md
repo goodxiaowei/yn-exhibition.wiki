@@ -783,22 +783,33 @@ comment: 切换中英文 "C" 中文 "E" 英文<br>
 ## response:
 ### 成功
 {<br>
-    "code":200,<br>
-    "msg":"请求成功",<br>
-    "data":{<br>
-        "id":"cnhome1",<br>
-        "imageName":"首页焦点图",<br>
-        "imageDesc":"中国医疗健康（印尼）品牌展",<br>
-        "imageContent":"<p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">印尼作为海上丝绸之路的重要节点国家，在东盟亦占据举足轻重的地位，其庞大的人口和消费市场有着强大的吸引力。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">为进一步落实“一带一路”倡议，为企业搭建开拓东南亚医疗健康市场的平台，国家商务部将于2018年11月28-30日在印尼雅加达举办首届中国医疗健康（印尼）品牌展，该展将由中国医药保健品进出口商会和商务部外贸事务发展局共同承办。</span></p><p style="text-indent: 2em; line-height: 1.5em;"><span style="font-size: 14px; font-family: 微软雅黑, " microsoft="">这将是国家商务部在海外主办的首个该细分领域的主题品牌展，将为中国医疗健康产业树立形象、促进优质产品和企业走出去提供最优质的平台和机遇。</span> </p>",<br>
-        "imageNum":1,<br>
-        "useType":1,<br>
-        "createId":"",<br>
-        "createDate":"2018-01-29 11:16:29.0",<br>
-        "imageUrl":"http://47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
-        "imagePath":"//47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
-        "imageHref":"",<br>
-        "positionType":1<br>
+  "code": 200,<br>
+  "msg": "请求成功",<br>
+  "data": {<br>
+    "focusImage": //焦点图{<br>
+      "id": "enhome1",<br>
+      "imageName": "首页焦点图",<br>
+      "imageDesc": "The must-attend show on health and well-being！",<br>
+      "imageContent": "<p>Indonesia is the largest economy in Southeast Asia and ASEAN, and the fulcrum of the &quot;Belt and Road&quot; strategy.</p><p>&nbsp;</p><p>At present its economy maintains steady growth, with a population of more \r\nthan 258 million, ranking fourth in the world and right after China, \r\nIndia, and the US.Statistics show that Indonesia has about \r\n15-20 million Chinese, one third of overseas Chinese, representing \r\nstrong consumption capacity and huge market demands.</p><p><br/></p>",<br>
+      "imageNum": 1,<br>
+      "useType": 2,<br>
+      "createId": "",<br>
+      "createDate": "2018-01-26 22:11:41.0",<br>
+      "imageUrl": "http://47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
+      "imagePath": "//47.94.174.103:8088/userfiles/2/images/focus/focusImage/2018/05/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180530141455.jpg",<br>
+      "imageHref": "",<br>
+      "positionType": 1<br>
+    },<br>
+    "homeLogo": {<br>
+      "id": "en1",<br>
+      "logo": "http://47.94.174.103:8088/userfiles/1/images/home/logo/2018/02/zhanhuilogo.png",<br>
+      "times": "28-30 November 2018",<br>
+      "wheres": "Jakarta,Indonesia",<br>
+      "lan": "1",<br>
+      "remarks": "",<br>
+      "bookAStand": "http://www.lezhan.com.cn/Web/ExhibitionInfo/CompanyEnroll.aspx?ExhibitionID=758&amp;ApplyType=2&amp;GetType="
     }<br>
+  }<br>
 }<br>
 ### 失败
 {<br>
