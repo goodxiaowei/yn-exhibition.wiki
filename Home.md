@@ -351,7 +351,11 @@ type: GET<br>
 param: language<br>
 required: true<br>
 default: "C"<br>
-comment: 切换中英文 "C" 中文 "E" 英文<br>
+comment: 切换中英文 "C" 中文 "E" 英文<br><br>
+
+param: title<br>
+required: false<br>
+comment: 标题 模糊查询<br>
 
 param: pageNum<br>
 required: true<br>
