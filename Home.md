@@ -1662,3 +1662,40 @@ comment: 取展会特色list中的id<br>
   "msg": "请求失败",<br>
   "data": "异常信息"<br>
 }<br>
+
+
+# 13 同期活动 查看更多
+url: http://47.94.174.103:8800/conferenceEventsById<br>
+type: GET<br>
+param: id<br>
+required: true<br>
+comment: 取同期活动list中的id<br>
+
+## response: <br>
+### 成功
+{<br>
+    "code":200,<br>
+    "msg":"请求成功",<br>
+    "data":{<br>
+        "id":"1c93f45aa1c941beba61d7c4069af7ef",<br>
+        "organizer":"",<br>
+        "nem":"A",<br>
+        "link":"",<br>
+        "eventName":"Belt and Road Forum on Healthcare Cooperation-Session 1:Herbal Medicines and Health Products Cooperation",<br>
+        "eventDate":"10:00-12:00, Nov. 29",<br>
+        "content":"<table cellspacing="0" cellpadding="0" width="539"><tbody><tr class="firstRow"><td width="123" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><span style="color: rgb(149, 55, 52);"><strong><span style="font-size: 19px; font-family: 仿宋; background: white; color: rgb(0, 0, 0);">10:10-10:30</span></strong></span></p></td><td width="275" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size: 19px; font-family: 仿宋; background: white; color: rgb(0, 0, 0);">Current Status and Regulation of Traditional   and Herbal Products in Indonesia-<em>GAPOTA</em></span></strong></p></td></tr><tr><td width="123" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size: 19px; font-family: 仿宋; background: white; color: rgb(0, 0, 0);">10:30-10:50</span></strong></p></td><td width="275" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><span style="color: rgb(149, 55, 52);"><strong><span style="color: rgb(0, 0, 0);"><span style="font-size: 19px; font-family: 仿宋; color: rgb(51, 51, 51); background: white;">Policies and Market Opportunities for   Traditional Medicines and Herbal Products in Malaysia-</span> <em><span style="font-size: 19px; font-family: 仿宋; color: rgb(51, 51, 51); background: white;">Malaysian   Association of Health Products</span></em></span></strong></span></p></td></tr><tr><td width="123" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">10:50-11:10</span></strong></p></td><td width="275" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">Development and Market Opportunities for   Traditional Medicines and Herbal Products in Thailand</span></strong></p></td></tr><tr><td width="123" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">11:10-11:30</span></strong></p><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white"> </span></strong></p><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white"> </span></strong></p><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white"> </span></strong></p><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">11:30-11:50 </span></strong></p></td><td width="275" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">Market Opportunities and Cooperation in   Traditional Medicines and Herbal Products in Singapore-</span> <em><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">Singapore   Chinese Medicines And Health Products Merchant Association</span></em></strong></p><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">Regulation and Market Opportunities for   Traditional Medicines in China</span></strong></p></td></tr><tr><td width="123" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">11:50-12:00</span></strong></p></td><td width="275" valign="top" style="padding: 0px 7px;"><p style="line-height: 1.5em;"><strong><span style="font-size:19px;font-family:仿宋;color:#333333;background:white">Interaction and Q&A</span></strong></p></td></tr></tbody></table><p><br/></p>",<br>
+        "location":"Meeting Room, 6th Floor",<br>
+        "sort":1,<br>
+        "createDate":"2018-01-26 23:34:17.0",<br>
+        "updateDate":"2018-10-22 13:16:14.0",<br>
+        "lan":"1",<br>
+        "remark":"123",<br>
+        "delFlag":"0"<br>
+    }<br>
+}<br>
+### 失败
+{<br>
+  "code": 500,<br>
+  "msg": "请求失败",<br>
+  "data": "异常信息"<br>
+}<br>
